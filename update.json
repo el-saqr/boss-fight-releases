@@ -1,0 +1,4 @@
+{
+ "data": "{\"version\": \"1.0.0\", \"date\": \"2026-12-21\", \"notes\": [\"First release with a setup: 10 bosses are ready on levels 1 to 10\", \"Free trial for 4 hours, or enter your license key\", \"Updates and new bosses from inside the app\"], \"setup\": {\"url\": \"https://github.com/el-saqr/boss-fight-releases/releases/download/v1.0.0/BossFight-Setup-1.0.0.exe\", \"size\": 142359685, \"sha256\": \"d2a508a6436dd901deedb2f1d44c2fb27d5d8fcce44e8c1b0286e90cae1a2d9f\"}, \"packs\": []}",
+ "sig": "SVt9FPz57HV50v/JAXvv5odpObIpp+AEYt5+ff2UvIeRzWbnjxdNHAIbccfszqxajEp7ovYYE0BsWY4CA8cTBg=="
+}
