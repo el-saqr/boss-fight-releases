@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.3.0\", \"date\": \"2026-12-22\", \"notes\": [\"Backgrounds: each of the 10 bosses has one, with a new Background link for OBS\", \"Choose another background for each boss, upload your own, or hide it with one button\", \"The next boss comes by himself: a 30 second countdown on top of the victory screen\", \"Change the seconds or switch it off under Overlays, or stop it on the Fight tab\"], \"setup\": {\"url\": \"https://github.com/el-saqr/boss-fight-releases/releases/download/v1.3.0/BossFight-Setup-1.3.0.exe\", \"size\": 146516543, \"sha256\": \"76f11d8262cced765eb58e0f06af6316fb13823ddc8386b97b70e8880733e067\"}, \"packs\": []}",
- "sig": "bBiC09FF9pEFZ7J5IWNnXQshhIxznGtFcFtCj4K3I2F8GEvLTf93rX7q7ALy/CF5zE0IdRVpU1YWyVqjqcrRCw=="
+ "data": "{\"version\": \"1.4.0\", \"date\": \"2026-12-22\", \"notes\": [\"A short introduction for new users, in English and Arabic\", \"See it again under Key \u0026 updates\"], \"setup\": {\"url\": \"https://github.com/el-saqr/boss-fight-releases/releases/download/v1.4.0/BossFight-Setup-1.4.0.exe\", \"size\": 146518448, \"sha256\": \"2e8578b6011874ef79e57adb1a29cd4e098858f753525b9d54fe1fa57f6c05b2\"}, \"packs\": []}",
+ "sig": "Ork/g3EQZ+0Ex4NEZ6UAlpGSCEL/e3xJ5zd145PFrDjCL9hoMUbN37OVOPsyPPZJRvMSvPnfiZ9h9ZnAKgvBCA=="
 }
